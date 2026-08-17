@@ -1,0 +1,5 @@
+# Compiled demo binaries
+*-c++
+*-rust
+*.o
+*.pdb
